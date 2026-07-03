@@ -1,1 +1,21 @@
-
+{
+  "Bollywood Movies": [
+    "3 Idiots",
+    "Dangal",
+    "Sholay",
+    "PK",
+    "Bahubali"
+  ],
+  "Cricketers": [
+    "Virat Kohli",
+    "MS Dhoni",
+    "Rohit Sharma",
+    "Sachin Tendulkar"
+  ],
+  "Indian Foods": [
+    "Biryani",
+    "Dosa",
+    "Samosa",
+    "Pani Puri"
+  ]
+}
